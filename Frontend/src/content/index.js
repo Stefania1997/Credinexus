@@ -1,0 +1,13 @@
+export { SITE } from './site.js';
+export { NAV_LINKS } from './nav.js';
+export { HERO } from './hero.js';
+export { ABOUT } from './about.js';
+export { SERVICES_SECTION } from './servicesSection.js';
+export { PERSONAS } from './personas.js';
+export { EMPRESAS } from './empresas.js';
+export { PROCESS } from './process.js';
+export { DIFFERENTIATORS } from './differentiators.js';
+export { CONTACT } from './contact.js';
+export { FOOTER } from './footer.js';
+export { FORM_NOTES, FORM_NEXT } from './form.js';
+export { PRIVACY, TERMS } from './legal.js';
