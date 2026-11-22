@@ -1,5 +1,5 @@
 export const ABOUT = {
-  eyebrow: 'Nuestra manera de asesorar',
+  eyebrow: 'Nuestra forma de trabajar.',
   title: 'Soluciones financieras con una',
   titleAccent: 'mirada estratégica.',
   highlight:

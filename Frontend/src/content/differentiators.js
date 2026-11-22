@@ -1,6 +1,6 @@
 export const DIFFERENTIATORS = {
   eyebrow: '¿Por qué CrediNexus?',
-  title: 'Una asesoría que entiende',
+  title: 'Conectamos tus necesidades con nuevas oportunidades.',
   titleAccent: 'tus necesidades.',
   subtitle: 'Cercanía y criterio profesional para que cada conversación entregue mayor claridad.',
   items: [
