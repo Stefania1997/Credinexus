@@ -1,8 +1,8 @@
 // Textos de apoyo del formulario (se muestran en la página de solicitud)
 export const FORM_NOTES = {
   confirmation:
-    'Al enviar, confirmas que los datos ingresados son verdaderos y que quieres que te contactemos para revisar tu solicitud.', // [CONFIRMAR]
-  trust: ['Sin compromiso'], // [CONFIRMAR] agrega aquí solo lo que CrediNexus pueda cumplir
+    'Al enviar, confirmas que los datos ingresados son verdaderos y que quieres que te contactemos para revisar tu solicitud.', 
+  trust: ['Sin compromiso'],
 };
 
 // Lado izquierdo de /solicitud: qué ocurre después de enviar.
@@ -12,7 +12,7 @@ export const FORM_NEXT = {
   steps: [
     {
       title: 'Recibimos tu solicitud',
-      text: 'Al enviarla verás un código de solicitud como comprobante.',
+      text: 'Una vez enviada, recibirás un mensaje de confirmación indicando que hemos recibido tu solicitud.',
     },
     {
       title: 'La revisamos',
@@ -22,5 +22,5 @@ export const FORM_NEXT = {
       title: 'Te contactamos',
       text: 'Nos comunicamos contigo por el canal que elijas: WhatsApp, teléfono o correo.',
     },
-  ], // [CONFIRMAR] textos y si se informa algún plazo
+  ], 
 };
